@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <title>🚨 NICO VIRUS DETECTED 🚨</title>
+  <style>
+    body {margin:0; height:100vh; background:#000; color:#0f0; font-family:Arial, sans-serif; text-align:center; overflow:hidden;}
+    h1 {color:#f00; font-size:3em; margin:20vh 0 10px; animation:blink 1s infinite;}
+    p {font-size:1.5em; margin:10px;}
+    .btn {margin:20px; padding:15px 40px; font-size:1.8em; border:none; border-radius:10px; cursor:pointer;}
+    #yes {background:#0f0; color:#000;}
+    #no {background:#f00; color:#fff;}
+    @keyframes blink {50% {opacity:0.4;}}
+  </style>
+</head>
+<body>
+  <h1 class="blink">🚨 NICO VIRUS ACTIVATED 🚨</h1>
+  <p>Your device is infected with Nico's legendary chaos virus.<br>4 trojans, 69 memes, and 1 big roast detected.</p>
+  
+  <p id="step">Follow instructions or lose everything in <span id="timer">60</span> seconds!</p>
+  
+  <button id="yes" class="btn" onclick="obey()">YES – SAVE ME NICO 😭</button>
+  <button id="no" class="btn" onclick="defy()">NO – I DARE YOU 💀</button>
+  
+  <p id="msg" style="margin-top:40px; font-size:1.6em; color:#ff0;"></p>
+
+  <script>
+    let time = 60;
+    const timer = document.getElementById('timer');
+    const msg = document.getElementById('msg');
+    const interval = setInterval(() => {
+      time--;
+      timer.textContent = time;
+      if (time <= 0) clearInterval(interval);
+    }, 1000);
+
+    function obey() {
+      document.getElementById('yes').disabled = true;
+      document.getElementById('no').disabled = true;
+      msg.innerHTML = "Obedient minion 🫡<br>Now screenshot this & send to Nico with caption 'I'M YOUR BITCH NOW' 😂<br>Or forward link to 3 friends... virus spreads!";
+      setTimeout(() => alert("Nah bro, just a prank! Nico got you good 🖕😂"), 8000);
+    }
+
+    function defy() {
+      msg.innerHTML = "Brave? Cute.<br>Self-destruct in 3... 2... 1...";
+      setTimeout(() => {
+        document.body.innerHTML = "<h1 style='color:#f00; margin-top:40vh;'>DEVICE FORMATTED 💀<br>Just kidding, tell Nico he wins 😂</h1>";
+      }, 3000);
+    }
+  </script>
+</body>
+</html>
